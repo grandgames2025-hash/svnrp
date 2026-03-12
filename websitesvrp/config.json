@@ -1,0 +1,101 @@
+{
+  "siteConfig": {
+    "siteName": "Department of Homeland Security",
+    "tagline": "Protecting Our Nation, Serving Our Communities",
+    "description": "The Department of Homeland Security is a federal agency dedicated to protecting the nation from threats and ensuring the security of our borders, infrastructure, and communities.",
+    "contactEmail": "recruitment@dhs.gov",
+    "contactPhone": "1-800-DHS-CALL",
+    "discordServer": "YOUR_DISCORD_SERVER_LINK_HERE"
+  },
+  "colors": {
+    "primary": "#003d82",
+    "secondary": "#c41e3a",
+    "accent": "#f5f5f5",
+    "dark": "#1a1a1a",
+    "light": "#666666"
+  },
+  "divisions": [
+    {
+      "name": "Air & Marine",
+      "icon": "🚁",
+      "description": "Protects our borders through air and maritime surveillance and enforcement operations."
+    },
+    {
+      "name": "Border Patrol",
+      "icon": "🚗",
+      "description": "Monitors and secures our national borders against illegal crossing and contraband."
+    },
+    {
+      "name": "Investigation",
+      "icon": "🔍",
+      "description": "Conducts federal investigations to identify and prevent threats to national security."
+    },
+    {
+      "name": "Customs",
+      "icon": "💳",
+      "description": "Regulates and facilitates international trade while enforcing customs laws."
+    },
+    {
+      "name": "Emergency Management",
+      "icon": "🏥",
+      "description": "Prepares for, responds to, and recovers from disasters and emergencies."
+    },
+    {
+      "name": "Cybersecurity",
+      "icon": "🔐",
+      "description": "Protects critical infrastructure and government systems from cyber threats."
+    }
+  ],
+  "requirements": [
+    {
+      "title": "Age",
+      "description": "Must be 18 years or older"
+    },
+    {
+      "title": "Citizenship",
+      "description": "Must be a legal citizen or permanent resident"
+    },
+    {
+      "title": "Background Check",
+      "description": "Subject to thorough background investigation"
+    },
+    {
+      "title": "Training",
+      "description": "Commitment to complete required training programs"
+    },
+    {
+      "title": "Physical Fitness",
+      "description": "Must meet physical fitness standards"
+    },
+    {
+      "title": "Drug Test",
+      "description": "Subject to drug screening and medical examination"
+    }
+  ],
+  "positions": [
+    {
+      "value": "agent",
+      "label": "Special Agent"
+    },
+    {
+      "value": "officer",
+      "label": "Border Patrol Officer"
+    },
+    {
+      "value": "inspector",
+      "label": "Customs Inspector"
+    },
+    {
+      "value": "pilot",
+      "label": "Pilot"
+    },
+    {
+      "value": "investigator",
+      "label": "Investigator"
+    },
+    {
+      "value": "cybersecurity",
+      "label": "Cybersecurity Specialist"
+    }
+  ]
+}
